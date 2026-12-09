@@ -6,7 +6,7 @@ import textwrap
 import nbformat as nbf
 
 ROOT = Path(__file__).resolve().parents[1]
-REF = "v1.0.0"
+REF = "v1.0.1"
 FILES = ["atlas.py", "requirements.txt"] + [str(p.relative_to(ROOT)) for p in sorted((ROOT/"data").rglob("*")) if p.is_file()]
 HASHES = {p: hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in FILES}
 
@@ -38,7 +38,9 @@ if local is None:
                 raise ValueError(f"Unexpected file content: {name}. Reopen the published notebook.")
             target.write_bytes(payload)
 
-required = {"numpy":"2.0.2", "pandas":"2.2.3", "networkx":"3.4.2", "matplotlib":"3.10.0"}
+print("Python:", sys.version.split()[0])
+print("Source files verified. Checking package versions.", flush=True)
+required = {"numpy":"2.2.6", "pandas":"2.2.3", "networkx":"3.4.2", "matplotlib":"3.10.0"}
 missing = []
 for package, version in required.items():
     try:
@@ -47,7 +49,8 @@ for package, version in required.items():
     except metadata.PackageNotFoundError:
         missing.append(f"{package}=={version}")
 if missing:
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", *missing])
+    print("Installing compatible binary packages:", missing, flush=True)
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "--only-binary=:all:", *missing])
 sys.path.insert(0, str(ROOT))
 print("Atlas data ready. CPU only. No API key required.")
 print("Package versions:", {name: metadata.version(name) for name in required})
