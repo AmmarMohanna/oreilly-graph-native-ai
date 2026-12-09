@@ -1,0 +1,7 @@
+employee_id,project_id,role,start_date
+E001,P001,Owner,2024-02-01
+E002,P001,Contributor,2024-05-15
+E005,P001,Contributor,2025-01-20
+E006,P001,QA Engineer,2024-11-01
+E003,P001,Observer,2026-10-20
+E002,P003,Technical Advisor,2026-07-01

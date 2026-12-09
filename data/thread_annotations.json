@@ -1,0 +1,12 @@
+{
+  "method": "Human-reviewed teaching annotations, not live LLM extraction",
+  "threads": {
+    "T100": {"kind": "announcement", "project_id": "P001"},
+    "T101": {"kind": "technical_question", "project_id": "P001"},
+    "T102": {"kind": "technical_question", "project_id": "P001"},
+    "T103": {"kind": "technical_question", "project_id": "P001"},
+    "T104": {"kind": "announcement", "project_id": "P001"},
+    "T105": {"kind": "welcome", "project_id": "P001"},
+    "T106": {"kind": "briefing_question", "project_id": "P001"}
+  }
+}

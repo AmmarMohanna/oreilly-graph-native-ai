@@ -1,0 +1,13 @@
+timestamp,channel,from_user,to_user,message_text,thread_id
+2026-06-10 11:35,#announcements,E001,,"Team: Atlas is officially moving to Q4. The compliance review added 6 weeks. Please update any customer-facing timelines.",T100
+2026-07-15 10:12,#atlas-project,E005,,"@marco quick question — does the Atlas retry handler fire for 503s or just 500s?",T101
+2026-07-15 10:18,#atlas-project,E002,E005,"both, but 503 has a shorter backoff. check retry_policy.yaml",T101
+2026-08-20 14:05,#atlas-project,E006,,"@marco for Atlas QA which env should I target for the integration tests?",T102
+2026-08-20 14:14,#atlas-project,E002,E006,"staging-atlas, not staging-general. we isolated it after the beacon incident",T102
+2026-09-05 16:40,#atlas-project,E005,,"atlas idempotency keys — are they UUIDs or do we hash the order id?",T103
+2026-09-05 16:52,#atlas-project,E002,E005,"UUIDs. we tried hashing early on but ran into collisions",T103
+2026-10-15 09:00,#announcements,E001,,"Welcoming Lina Park to engineering on Tuesday. She'll shadow the Atlas team through launch week.",T104
+2026-10-20 09:30,#atlas-project,E003,,"Just arrived! Really excited to be on the Atlas team. Any pointers?",T105
+2026-10-20 09:45,#atlas-project,E002,E003,"welcome! sara will do intro tomorrow but ping me anytime. architecture doc is pinned here",T105
+2026-10-21 14:00,DM:marco-lina,E003,E002,"@marco for Friday I need to present the launch plan — any tips?",T106
+2026-10-21 14:08,DM:marco-lina,E002,E003,"focus on: 1) why Q4 not Q3 (compliance), 2) rollout plan, 3) failure modes. that's what elena will ask about",T106

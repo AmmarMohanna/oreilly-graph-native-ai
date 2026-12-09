@@ -1,0 +1,14 @@
+[
+  {
+    "claim_id": "C01", "project_id": "P001", "quarter": "2026-Q3",
+    "source_date": "2026-05-20", "status": "conditional target",
+    "source": "meeting_notes/2026-05-20_atlas-planning.md",
+    "quote": "**Q3 launch target confirmed** pending compliance review"
+  },
+  {
+    "claim_id": "C02", "project_id": "P001", "quarter": "2026-Q4",
+    "source_date": "2026-06-10", "status": "revised target",
+    "source": "meeting_notes/2026-06-10_q3-review.md",
+    "quote": "**Atlas launch moves from Q3 to Q4 2026.** Target: October 22"
+  }
+]

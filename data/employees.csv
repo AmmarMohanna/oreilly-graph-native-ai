@@ -1,0 +1,7 @@
+employee_id,name,email,team,role,start_date
+E001,Sara Lee,sara.lee@acme.co,Engineering,Engineering Lead,2024-02-01
+E002,Marco Rossi,marco.rossi@acme.co,Engineering,Senior Engineer,2024-05-15
+E003,Lina Park,lina.park@acme.co,Engineering,Software Engineer,2026-10-20
+E004,Sarah Lee,sarah.lee@acme.co,Sales,Account Manager,2025-03-10
+E005,Hannah Weber,hannah.weber@acme.co,Engineering,Backend Engineer,2025-01-20
+E006,Priya Sharma,priya.sharma@acme.co,Engineering,QA Engineer,2024-11-01
