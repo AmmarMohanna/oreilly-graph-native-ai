@@ -5,8 +5,8 @@ The examples connect the course's graph modeling decisions to executable checks.
 
 | Notebook | Open in Colab | Course slot |
 | --- | --- | --- |
-| 1. Records, graph views, and evidence | [Open notebook 1](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/main/01_graph_views.ipynb) | 25–45 minutes |
-| 2. Validation, failure cases, and change | [Open notebook 2](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/main/02_validation_and_change.ipynb) | 85–105 minutes |
+| 1. Records, graph views, and evidence | [Open notebook 1](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/v1.0.1/01_graph_views.ipynb) | 25–45 minutes |
+| 2. Validation, failure cases, and change | [Open notebook 2](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/v1.0.1/02_validation_and_change.ipynb) | 85–105 minutes |
 
 [Workshop slides](https://docs.google.com/presentation/d/1otwCLZUmwlU5jUGGqB0WKaConPjJ8SAzUu4ecWMfEYQ/edit)
 
@@ -31,10 +31,11 @@ Students can rerun or change the notebooks after the course.
 - [Blank contract worksheet](docs/contract-worksheet.md)
 - [Source packet and provenance](data/README.md)
 - [Model and query functions](atlas.py)
+- [Validation record](docs/validation.md)
 
 ## Run locally
 
-Use Python 3.12 in a virtual environment.
+Use Python 3.12 or 3.13 in a virtual environment.
 
 ```bash
 python3.12 -m venv .venv
@@ -44,7 +45,8 @@ python -m pytest -q
 python scripts/execute_notebooks.py
 ```
 
-Executed notebooks and figures appear in `build/`. GitHub Actions runs the same tests in clean kernels.
+Executed notebooks and figures appear in `build/`. GitHub Actions tests both Python versions in clean kernels.
+The Colab links use release v1.0.1. This release supports Colab's Python 3.13 runtime without compiling NumPy.
 
 ## Scope
 
