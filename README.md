@@ -8,7 +8,7 @@ The examples connect the course's graph modeling decisions to executable checks.
 | 1. Records, graph views, and evidence | [Open notebook 1](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/v1.0.1/01_graph_views.ipynb) | 25–45 minutes |
 | 2. Validation, failure cases, and change | [Open notebook 2](https://colab.research.google.com/github/AmmarMohanna/oreilly-graph-native-ai/blob/v1.0.1/02_validation_and_change.ipynb) | 85–105 minutes |
 
-[Workshop slides](https://docs.google.com/presentation/d/1otwCLZUmwlU5jUGGqB0WKaConPjJ8SAzUu4ecWMfEYQ/edit)
+[Workshop slides (PDF)](slides/designing-graph-native-ai.pdf)
 
 ## Run a notebook
 
